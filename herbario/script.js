@@ -68,7 +68,7 @@ plantas.forEach((p) => {
   }
 });
 
-// Función con alert (visto en clase)
+// Función con alert
 function solicitar(nombre) {
   alert(`Solicitud registrada para la especie: ${nombre}`);
 }
