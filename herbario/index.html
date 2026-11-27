@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Herbario Viento Sur | Catálogo Botánico</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR (Flexbox + links internos y externos) -->
+    <nav>
+      <ul class="links links-principales">
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#zonas">Zonas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li>
+          <a href="https://www.inaturalist.org" target="_blank">iNaturalist</a>
+        </li>
+        <li><a href="https://www.kew.org" target="_blank">Kew Gardens</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+      <h1>Herbario Viento Sur</h1>
+      <h2>Catálogo botánico de especies nativas</h2>
+      <p>
+        Registro digital de plantas recolectadas en campo con notas de hábitat,
+        floración y estado de conservación.
+      </p>
+      <img
+        src="https://picsum.photos/seed/herbario/900/220"
+        alt="Ilustración botánica"
+      />
+    </header>
+
+    <!-- CATÁLOGO DINÁMICO (innerHTML) -->
+    <section id="catalogo" class="seccion">
+      <h2>🌿 Catálogo de especies disponibles</h2>
+      <p class="subtitulo">
+        Se muestran solo las especies actualmente disponibles para estudio.
+      </p>
+      <div class="principal" id="contenedor-plantas"></div>
+    </section>
+
+    <!-- ZONAS (CSS Grid) -->
+    <section id="zonas" class="seccion">
+      <h2>🗺️ Zonas de recolección</h2>
+      <div class="zonas-grid">
+        <article class="zona">Patagonia</article>
+        <article class="zona">Selva Misionera</article>
+        <article class="zona">Chaco Seco</article>
+        <article class="zona">Pampa Húmeda</article>
+        <article class="zona">Delta del Paraná</article>
+        <article class="zona">Yungas</article>
+      </div>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section id="contacto" class="seccion">
+      <h2>📮 Solicitar muestras</h2>
+      <form action="/solicitud" method="POST">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="pass">Contraseña de investigador</label>
+        <input type="password" id="pass" name="pass" />
+
+        <label for="estudio">Tipo de estudio</label>
+        <select name="estudio" id="estudio">
+          <option value="taxonomia">Taxonomía</option>
+          <option value="conservacion">Conservación</option>
+          <option value="genetica">Genética</option>
+        </select>
+
+        <label for="comentario">Comentarios</label>
+        <textarea id="comentario" name="comentario"></textarea>
+
+        <button type="submit">Enviar solicitud</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>
+        Herbario Viento Sur &copy; 2026 — Proyecto educativo de HTML, CSS y JS
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
